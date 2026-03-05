@@ -53,7 +53,7 @@ async function getWeather() {
       return;
     }
 
-    wrapper.innerHTML = ""; // Очистим старую погоду
+    wrapper.innerHTML = ""; 
 
     const div = document.createElement("div");
     const condition = data.current.condition.text;
@@ -64,7 +64,7 @@ async function getWeather() {
     } else if (condition === "Sunny") {
       iconUrl = "https://cdn-icons-png.flaticon.com/512/2108/2108730.png";
     } else {
-      iconUrl = data.current.condition.icon; // Дефолтная иконка от API
+      iconUrl = data.current.condition.icon; 
     }
 
     div.innerHTML = `
